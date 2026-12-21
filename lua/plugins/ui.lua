@@ -40,6 +40,7 @@ return {
     'vyfor/cord.nvim',
     build = ':Cord update',
     event = 'VeryLazy',
+    enabled = false,
     opts = {
       editor = {
         client = 'neovim',

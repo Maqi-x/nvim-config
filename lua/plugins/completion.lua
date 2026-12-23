@@ -7,9 +7,8 @@ return {
       'hrsh7th/cmp-path',
       {
         'garymjr/nvim-snippets',
-        dependencies = { 'rafamadriz/friendly-snippets' },
         opts = {
-          friendly_snippets = true,
+          friendly_snippets = false,
           search_paths = { vim.fn.stdpath('config') .. '/snippets' },
         },
       },
